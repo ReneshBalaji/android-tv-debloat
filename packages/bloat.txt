@@ -1,0 +1,16 @@
+# Bloat not needed on a home TV. Safe to disable.
+com.sony.dtv.sonyselect                 # Sony Select: app promotions
+com.sony.dtv.sonyselect.overlay         # Sony Select overlay
+com.sony.dtv.demomode                   # Shop-display demo mode
+com.sony.dtv.demosupport                # Demo mode support
+com.sony.dtv.multiscreendemo            # Shop-display multi-screen demo
+com.sony.dtv.b2b.hotelmode              # Hotel mode (business displays)
+com.sony.dtv.b2b.rs232csupport          # RS-232C control (business displays) - persistent, keeps running even when disabled
+com.sony.dtv.b2b.vendorprotocol         # Vendor control protocol (business displays) - persistent, keeps running even when disabled
+com.sony.dtv.b2b.importexport           # Business settings import/export
+com.sony.dtv.imanual                    # Built-in i-Manual
+com.sony.dtv.smarthelp                  # Help app
+com.sony.dtv.customersupport            # Customer support app
+com.google.android.play.games           # Google Play Games
+com.google.android.marvin.talkback      # TalkBack screen reader (keep if you use it)
+com.android.printspooler                # Printing

@@ -1,0 +1,7 @@
+# Trackers and telemetry. Safe to disable: no visible feature is lost.
+tv.samba.ssm                            # Samba TV: automatic content recognition (ACR) - reads what is on screen and reports viewing data for ads
+com.qterics.da.product                  # Qterics device analytics agent
+com.sony.dtv.da.service                 # Sony device/usage analytics
+com.google.android.feedback             # Google feedback / crash report uploader
+com.google.android.tv.bugreportsender   # Google TV bug report sender
+com.sony.dtv.sonybugreportsys           # Sony bug report collector

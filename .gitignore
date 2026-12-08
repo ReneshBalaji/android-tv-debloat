@@ -1,0 +1,8 @@
+﻿# ADB binaries (download them yourself)
+platform-tools/
+*.zip
+
+# Per-TV output: may contain your device's details
+disabled-packages.log
+*.log
+screenshots/

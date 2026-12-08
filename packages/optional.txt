@@ -1,0 +1,17 @@
+# Optional: only used with -IncludeOptional. Each one removes a feature; delete lines you want to keep.
+com.sony.dtv.discovery                  # Discover button menu on the remote (~30 MB) - persistent, keeps running even when disabled
+com.google.android.tvrecommendations    # "Recommended for you" rows on the stock home screen (~20 MB)
+com.google.android.videos               # Google TV movie store
+com.google.android.youtube.tvmusic      # YouTube Music
+com.amazon.amazonvideo.livingroom       # Prime Video
+
+# Not applied by default. Remove the leading '#' to include them.
+# com.google.android.katniss            # Google Assistant / voice search (~80 MB) - the mic button stops working
+# com.google.android.speech.pumpkin     # Offline voice recognition (goes with katniss)
+# com.google.android.apps.mediashell    # Chromecast built-in (~20 MB) - no casting from phones
+# com.sony.huey.dlna.module             # DLNA renderer - no "Play To" from phones/PCs
+# com.sony.huey.dlna.renderersettings   # DLNA renderer settings
+# com.sonyericsson.dlna                 # DLNA
+# com.sony.dtv.hbbtvlauncher            # HbbTV red-button interactive broadcast
+# com.sony.dtv.interactivetvutil        # Interactive TV utility (HbbTV)
+# com.sony.dtv.interactivetvutil.output # Interactive TV utility output
